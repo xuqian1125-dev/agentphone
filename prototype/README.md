@@ -27,9 +27,13 @@
 ## 本地预览与部署
 
 ```bash
-python3 -m http.server 8765        # 然后打开 http://127.0.0.1:8765/
-npx vercel deploy --prod           # 部署到 Vercel（首次会提示关联项目）
+cd prototype && python3 -m http.server 8765    # 本地预览：打开 http://127.0.0.1:8765/
 ```
+
+**自动部署**：Vercel 项目 `agentphone-prototype` 已连接这个仓库，根目录设为 `prototype`。
+推送到 `main` 分支会自动更新线上站点 https://agentphone-prototype.vercel.app ；推送到其他分支会生成一个预览地址。
+
+需要手动部署时，在**仓库根目录**运行 `npx vercel deploy --prod`。在 `prototype/` 里运行会因为根目录设置而找不到文件。
 
 `vercel.json` 给所有页面加了 `noindex`，避免原型被搜索引擎收录。
 
