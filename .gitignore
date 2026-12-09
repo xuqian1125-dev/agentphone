@@ -1,0 +1,13 @@
+# 别家公司的参考视频，不入库
+/1.mp4
+/2.mp4
+# 视频渲染产物、配音缓存、字体原文件（都可以重新生成或下载，见 video/README.md）
+video/out/
+video/audio/
+video/assets/fonts/
+__pycache__/
+# 部署配置与密钥
+.vercel/
+.env*
+node_modules/
+.DS_Store

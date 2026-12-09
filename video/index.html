@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AgentPhone · AI 工作手机 · 产品原型介绍</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div class="bg"><div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div><div class="grid"></div></div>
+
+  <!-- ================= 开场 ================= -->
+  <section class="scene" id="s-intro">
+    <div style="position:absolute;left:150px;top:250px;width:980px">
+      <div data-in="s+0.3" data-a="pop" class="logo" style="width:112px;height:112px;font-size:60px"><i data-ic="phonespark"></i></div>
+      <div data-in="s+0.6" style="font-size:118px;font-weight:700;margin-top:36px;letter-spacing:1px;line-height:1"><span class="grad">Agent</span>Phone</div>
+      <div data-in="s+0.9" style="font-size:54px;font-weight:700;margin-top:26px;letter-spacing:4px">AI 工作手机</div>
+      <div data-in="1+0" style="font-size:32px;color:#b9c6ea;margin-top:34px">一个合规的移动工位 · 一支随时待命的 AI 团队</div>
+      <div data-in="1+1.4" class="chips" style="margin-top:30px;gap:14px">
+        <span class="chip b" style="font-size:21px;padding:8px 18px">系统级预置</span><span class="chip" style="font-size:21px;padding:8px 18px">电话 · 短信 · IM</span><span class="chip v" style="font-size:21px;padding:8px 18px">AI 智能体</span><span class="chip" style="font-size:21px;padding:8px 18px">eKYC 认证</span><span class="chip g" style="font-size:21px;padding:8px 18px">电脑管理台</span>
+      </div>
+    </div>
+    <div class="phone" data-in="s+0.1" data-a="rise" data-d="1.1" style="left:1270px;top:100px">
+      <div class="screen">
+        <div class="scr home">
+          <div class="clock">14:32</div>
+          <div class="date">12月8日 星期二 · 工作空间</div>
+          <div class="widget" data-in="s+1.0">
+            <div class="wt"><i data-ic="sparkles"></i>AI 助理 · 今日待办</div>
+            <div class="wi"><em>15:00</em>回电 王建国（房贷方案）</div>
+            <div class="wi"><em>16:30</em>eKYC 面签 陈晓雨</div>
+            <div class="wi"><em>进行中</em>AI 外呼「12 月账单提醒」64%</div>
+          </div>
+          <div class="apps">
+            <div class="app" data-in="s+1.2" data-a="pop"><div class="ico i-call"><i data-ic="phone"></i></div>工作电话</div>
+            <div class="app" data-in="s+1.3" data-a="pop"><div class="ico i-im"><i data-ic="message"></i></div>工作消息</div>
+            <div class="app" data-in="s+1.4" data-a="pop"><div class="ico i-sms"><i data-ic="sms"></i></div>短信</div>
+            <div class="app" data-in="s+1.5" data-a="pop"><div class="ico i-kyc"><i data-ic="scanface"></i></div>eKYC</div>
+            <div class="app" data-in="s+1.6" data-a="pop"><div class="ico i-doc"><i data-ic="doc"></i></div>文档</div>
+            <div class="app" data-in="s+1.7" data-a="pop"><div class="ico i-ai"><i data-ic="sparkles"></i></div>AI 助理</div>
+            <div class="app" data-in="s+1.8" data-a="pop"><div class="ico i-cus"><i data-ic="users"></i></div>客户</div>
+            <div class="app" data-in="s+1.9" data-a="pop"><div class="ico i-apv"><i data-ic="checksq"></i></div>审批</div>
+          </div>
+          <div class="dock"><div class="ico i-call"><i data-ic="phone"></i></div><div class="ico i-im"><i data-ic="message"></i></div><div class="ico i-cam"><i data-ic="camera"></i></div><div class="ico i-ai"><i data-ic="sparkles"></i></div></div>
+        </div>
+      </div>
+    </div>
+    <div data-in="1+0.4" data-a="right" style="position:absolute;left:1040px;top:250px"><div class="card" data-float="6,1.1,0" style="position:relative;padding:14px 20px"><div class="ct" style="font-size:20px"><i data-ic="mic" style="color:#7fe8dc"></i>通话自动转写</div></div></div>
+    <div data-in="1+0.9" data-a="left" style="position:absolute;left:1590px;top:470px"><div class="card" data-float="7,0.9,1.5" style="position:relative;padding:14px 20px"><div class="ct" style="font-size:20px"><i data-ic="bot" style="color:#c3b3ff"></i>6 个 AI 智能体在线</div></div></div>
+    <div data-in="1+1.4" data-a="right" style="position:absolute;left:1060px;top:720px"><div class="card" data-float="6,1.0,3" style="position:relative;padding:14px 20px"><div class="ct" style="font-size:20px"><i data-ic="shieldck" style="color:#86efac"></i>合规守护 已开启</div></div></div>
+  </section>
+
+  <!-- ================= 痛点 ================= -->
+  <section class="scene" id="s-pain">
+    <div class="ttl" style="top:120px">
+      <div data-in="0+0" class="kicker">今天的困境</div>
+      <div data-in="0+0.3" class="h2" style="margin-top:18px">客户沟通，散落在各处</div>
+    </div>
+    <div style="position:absolute;left:0;right:0;top:330px;display:flex;justify-content:center;gap:22px">
+      <div data-in="0+1.4" data-a="pop"><div class="chip" data-float="5,1.3,0" style="font-size:22px;padding:9px 20px;display:flex;gap:8px;align-items:center"><i data-ic="phone"></i>座机</div></div>
+      <div data-in="0+1.8" data-a="pop"><div class="chip" data-float="5,1.1,1" style="font-size:22px;padding:9px 20px;display:flex;gap:8px;align-items:center"><i data-ic="monitor"></i>电脑坐席</div></div>
+      <div data-in="0+2.6" data-a="pop"><div class="chip a" data-float="5,1.2,2" style="font-size:22px;padding:9px 20px;display:flex;gap:8px;align-items:center"><i data-ic="smartphone"></i>员工私人手机</div></div>
+      <div data-in="0+3.0" data-a="pop"><div class="chip a" data-float="5,1.0,3" style="font-size:22px;padding:9px 20px;display:flex;gap:8px;align-items:center"><i data-ic="message"></i>私人微信 / IM</div></div>
+      <div data-in="0+3.4" data-a="pop"><div class="chip" data-float="5,1.4,4" style="font-size:22px;padding:9px 20px;display:flex;gap:8px;align-items:center"><i data-ic="doc"></i>纸质记录</div></div>
+    </div>
+    <div class="tile" data-in="1+0" style="left:130px;top:450px;width:520px;height:320px"><div class="ti a"><i data-ic="wallet"></i></div><h4>成本高</h4><p>座机、电脑和坐席系统投入大；外勤与移动场景覆盖不了</p></div>
+    <div class="tile" data-in="1+1.5" style="left:700px;top:450px;width:520px;height:320px"><div class="ti v"><i data-ic="eyeoff"></i></div><h4>看不见</h4><p>沟通过程没有记录，质检靠抽查，管理靠经验和自觉</p></div>
+    <div class="tile" data-in="2+0" style="left:1270px;top:450px;width:520px;height:320px;border-color:rgba(255,90,95,.35)"><div class="ti r"><i data-ic="userminus"></i></div><h4>留不住</h4><p>客户在员工私人手机和微信里，离职带走客户、私下飞单</p></div>
+  </section>
+
+  <!-- ================= 架构 ================= -->
+  <section class="scene" id="s-arch">
+    <div class="ttl" style="top:110px">
+      <div data-in="0+0" class="kicker">产品构成</div>
+      <div data-in="0+0.2" class="h2" style="margin-top:18px">一部手机 · 一组智能体 · 一个管理台</div>
+    </div>
+    <div class="col" data-in="1+0" data-on="1+0,2+0" style="left:120px">
+      <div class="hd"><div class="ti b"><i data-ic="smartphone"></i></div><div><h4>AI 工作手机</h4><p>员工的移动工位</p></div></div>
+      <ul><li><i data-ic="phone"></i>工作电话</li><li><i data-ic="message"></i>工作 IM</li><li><i data-ic="sms"></i>短信</li><li><i data-ic="scanface"></i>eKYC 认证</li><li><i data-ic="doc"></i>文档与表单</li><li><i data-ic="sparkles"></i>AI 助理</li></ul>
+      <div class="ft hint g" data-in="1+2.6"><i data-ic="shieldck"></i><span>系统级预置 · 无法卸载<br>恢复出厂后自动重新纳管</span></div>
+    </div>
+    <div class="col" data-in="2+0" style="left:710px">
+      <div class="hd"><div class="ti v"><i data-ic="bot"></i></div><div><h4>AI 智能体</h4><p>端云协同 · 随时待命</p></div></div>
+      <ul><li><i data-ic="headset" style="color:#c3b3ff"></i>外呼智能体</li><li><i data-ic="message" style="color:#c3b3ff"></i>消息智能体</li><li><i data-ic="mic" style="color:#c3b3ff"></i>通话助手</li><li><i data-ic="shield" style="color:#c3b3ff"></i>合规守护</li><li><i data-ic="doc" style="color:#c3b3ff"></i>文书智能体</li><li><i data-ic="layers" style="color:#c3b3ff"></i>流程智能体</li></ul>
+      <div class="ft hint v"><i data-ic="sparkles"></i><span>可配置话术、知识库<br>与转人工规则</span></div>
+    </div>
+    <div class="col" data-in="3+0" style="left:1300px">
+      <div class="hd"><div class="ti c"><i data-ic="monitor"></i></div><div><h4>管理台</h4><p>电脑端 + 移动管理端</p></div></div>
+      <ul><li><i data-ic="chart" style="color:#7fe8dc"></i>实时看板</li><li><i data-ic="search" style="color:#7fe8dc"></i>日志检索</li><li><i data-ic="checksq" style="color:#7fe8dc"></i>AI 质检</li><li><i data-ic="alert" style="color:#7fe8dc"></i>风险预警</li><li><i data-ic="users" style="color:#7fe8dc"></i>客户资产</li><li><i data-ic="lock" style="color:#7fe8dc"></i>设备管控</li></ul>
+      <div class="ft hint" style="background:rgba(43,212,197,.14);color:#cdf7f1"><i data-ic="layers" style="color:#7fe8dc"></i><span>开放 API<br>对接 CRM 与业务系统</span></div>
+    </div>
+    <div class="flow" data-in="4+0" data-a="fade" style="left:626px;top:533px;width:78px"><b></b><b></b></div>
+    <div class="flow" data-in="4+0" data-a="fade" style="left:1216px;top:533px;width:78px"><b></b><b></b></div>
+    <div data-in="4+0.3" data-a="fade" style="position:absolute;left:0;right:0;top:812px;text-align:center;font-size:24px;color:#b9c6ea">通话 · 消息 · 文档 · 认证记录 <span style="color:#7fe8dc">→ 实时同步 · 自动分析</span></div>
+  </section>
+
+  <!-- ================= 01 工作通讯 ================= -->
+  <section class="scene" id="s-comm">
+    <div class="chap">
+      <div data-in="s+0.2" class="kicker"><span class="no">01</span>工作通讯</div>
+      <div data-in="s+0.4" class="h2">每一次沟通<br>都自动留痕、自动成文</div>
+      <ul class="pts">
+        <li data-in="0+0.5" data-on="0+0.5,1+0"><div class="ib"><i data-ic="phone"></i></div><div><b>一部手机，全渠道沟通</b><span>电话 · 短信 · IM 统一收发</span></div></li>
+        <li data-in="1+0" data-on="1+0,2+0"><div class="ib"><i data-ic="idcard"></i></div><div><b>来电画像</b><span>客户信息与上次要点自动弹出</span></div></li>
+        <li data-in="2+0" data-on="2+0,3+0"><div class="ib"><i data-ic="mic"></i></div><div><b>实时转写 + AI 提示</b><span>话术建议与合规提醒</span></div></li>
+        <li data-in="3+0" data-on="3+0"><div class="ib"><i data-ic="doc"></i></div><div><b>自动成文、实时同步</b><span>小结、待办、标签自动入库</span></div></li>
+      </ul>
+    </div>
+    <div class="phone" data-in="s+0" data-a="right" style="left:800px;top:100px">
+      <div class="screen">
+        <div class="scr" data-in="s+0" data-a="none" data-out="1+0">
+          <div class="ah">沟通<span class="sub">工作空间</span></div>
+          <div class="tabs"><span class="on">全部</span><span>电话</span><span>短信</span><span>IM</span></div>
+          <div class="li" data-in="0+0.3"><div class="av c1">王</div><div><div class="nm">王建国</div><div class="ds"><span class="pchip">电话</span> 呼出 03:12 · 房贷方案</div></div><div class="tm">11/28</div></div>
+          <div class="li" data-in="0+0.45"><div class="av c2">陈</div><div><div class="nm">陈晓雨</div><div class="ds"><span class="pchip g">IM</span> 好的，明天下午可以面签</div></div><div class="tm">13:05</div></div>
+          <div class="li" data-in="0+0.6"><div class="av c3">赵</div><div><div class="nm">赵磊</div><div class="ds"><span class="pchip a">短信</span> 还款链接已收到，谢谢</div></div><div class="tm">12:41</div></div>
+          <div class="li" data-in="0+0.75"><div class="av c6">云</div><div><div class="nm">云帆客户群 (86)</div><div class="ds"><span class="pchip g">IM</span> 李明：本周活动已更新</div></div><div class="tm">11:20</div></div>
+          <div class="li" data-in="0+0.9"><div class="av c5">孙</div><div><div class="nm">孙婷</div><div class="ds"><span class="pchip">电话</span> 呼入 05:47 · 保单咨询</div></div><div class="tm">昨天</div></div>
+          <div class="li" data-in="0+1.05"><div class="av c4">周</div><div><div class="nm">周立</div><div class="ds"><span class="pchip a">短信</span> 面签材料清单已发送</div></div><div class="tm">昨天</div></div>
+          <div class="li" data-in="0+1.2"><div class="av c1">林</div><div><div class="nm">林**</div><div class="ds"><span class="pchip g">IM</span> 收到方案了，我再看看</div></div><div class="tm">周日</div></div>
+        </div>
+        <div class="scr callbg" data-in="1+0" data-a="slide" data-out="2+0" data-sfx="ring">
+          <div style="text-align:center;font-size:15px;opacity:.7;margin-top:14px">工作电话 · 来电</div>
+          <div class="who"><div class="av c1">王</div><div class="nm">王建国</div><div class="ds">138****6652 · VIP 客户 · 合作 3 年</div></div>
+          <div class="aic" data-in="1+0.7"><div class="t"><i data-ic="sparkles"></i>AI 来电画像</div>上次沟通 11/28：关注首套房贷利率，预算约 200 万。<br>待办：发送利率方案。</div>
+          <div class="cbtns"><div class="cbtn red"><i data-ic="phonedown"></i></div><div class="cbtn grn" id="comm-accept"><i data-ic="phone"></i></div></div>
+        </div>
+        <div class="scr callbg" data-in="2+0" data-a="fade" data-out="3+0">
+          <div class="who" style="margin-top:30px"><div class="av c1" style="width:80px;height:80px;font-size:34px">王</div><div class="nm" style="font-size:30px">王建国</div><div class="ds" id="comm-timer" style="font-size:20px;opacity:.85">00:08</div></div>
+          <div style="text-align:center;margin-top:14px"><span class="rec"><span class="dot" style="width:8px;height:8px"></span>录音中 · 实时转写</span></div>
+          <div class="wave" id="comm-wave"></div>
+          <div class="cgrid">
+            <div><div class="cbtn gry"><i data-ic="micoff"></i></div>静音</div><div><div class="cbtn gry"><i data-ic="grid"></i></div>键盘</div><div><div class="cbtn gry"><i data-ic="volume"></i></div>免提</div>
+            <div><div class="cbtn gry"><i data-ic="pen"></i></div>备注</div><div><div class="cbtn gry"><i data-ic="phonefwd"></i></div>转接</div><div><div class="cbtn gry"><i data-ic="sparkles"></i></div>AI 助手</div>
+          </div>
+          <div class="cbtns" style="justify-content:center"><div class="cbtn red"><i data-ic="phonedown"></i></div></div>
+        </div>
+        <div class="scr" data-in="3+0" data-a="slide">
+          <div class="ah">通话已结束<span class="sub">03:12</span></div>
+          <div class="acard" data-in="3+0.6" style="border:1.5px solid #c7d6ff">
+            <div class="row" style="gap:8px;font-weight:700;color:var(--p-pri);font-size:15px"><i data-ic="sparkles"></i>AI 通话小结已生成</div>
+            <div style="font-size:15px;line-height:1.6;margin-top:8px;color:var(--p-ink2)">客户关注首套房贷利率，计划周四到店详谈。</div>
+            <div style="margin-top:10px;display:flex;gap:6px"><span class="pchip g">意向 高</span><span class="pchip">房贷</span><span class="pchip v">VIP</span></div>
+          </div>
+          <div class="acard" data-in="3+1.2"><div class="lab">待办（已加入日程）</div><div class="val" style="font-size:15px;margin-top:8px">☐ 周四 15:00 到店面谈</div><div class="val" style="font-size:15px;margin-top:6px">☐ 发送利率方案 PDF</div></div>
+          <div class="acard" data-in="3+2.2" style="display:flex;align-items:center;gap:8px;color:#15803d;font-size:15px;font-weight:700"><i data-ic="checkcircle"></i>已同步至管理台 · 客户档案已更新</div>
+          <div class="acard" data-in="3+2.9"><div class="lab">AI 建议下一步</div><div class="val" style="font-size:15px;margin-top:6px">发送「限时优惠方案」，并设置周四面谈提醒</div><div style="display:flex;gap:8px;margin-top:10px"><span class="pchip">一键发送</span><span class="pchip v">设置提醒</span></div></div>
+          <div class="acard" data-in="3+3.4" style="display:flex;align-items:center;gap:12px"><div style="width:38px;height:38px;border-radius:50%;background:#eef2ff;color:#3366ff;display:grid;place-items:center;font-size:16px"><i data-ic="play"></i></div><div><div style="font-size:15px;font-weight:700">通话录音 03:12</div><div style="font-size:12px;color:var(--p-muted)">已加密上传 · 转写 46 句</div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-in="0+1.2" data-a="right" data-out="1+0" style="left:1272px;top:110px;width:560px">
+      <div class="ct"><i data-ic="layers" style="color:#7fe8dc"></i>统一沟通入口<span class="tag">一个客户 · 一条时间线</span></div>
+      <div class="arow" data-in="0+1.6"><i data-ic="phone" style="color:#4ade80"></i><span>工作电话<span class="sm">企业号码 / 号码池外呼，自动录音</span></span></div>
+      <div class="arow" data-in="0+2.0"><i data-ic="sms" style="color:#2bd4c5"></i><span>短信<span class="sm">模板发送，敏感词自动校验</span></span></div>
+      <div class="arow" data-in="0+2.4"><i data-ic="message" style="color:#7aa2ff"></i><span>工作 IM<span class="sm">自有 IM · 企业微信 · WhatsApp 等</span></span></div>
+      <div class="arow" data-in="0+2.8"><i data-ic="users" style="color:#c3b3ff"></i><span>客户归并<span class="sm">多渠道记录合并到同一客户档案</span></span></div>
+    </div>
+    <div class="card" data-in="2+0" data-a="right" data-out="3+0.1" style="left:1272px;top:110px;width:560px">
+      <div class="ct"><i data-ic="mic" style="color:#7fe8dc"></i>实时转写<span class="tag"><span class="dot" style="width:8px;height:8px;margin-right:6px"></span>通话中</span></div>
+      <div class="bub c" data-in="2+0.4"><small>客户 · 王建国</small>上次说的那个方案，现在利率是多少？</div>
+      <div class="bub e" data-in="2+1.7"><small>我 · 李明</small>王先生，目前首套利率 3.1%，本月还有限时优惠。</div>
+      <div class="bub c" data-in="2+3.2"><small>客户 · 王建国</small>那我周四下午过来，详细聊聊。</div>
+    </div>
+    <div class="card" data-in="2+1.0" data-a="right" data-out="3+0.1" style="left:1272px;top:560px;width:560px">
+      <div class="ct"><i data-ic="sparkles" style="color:#c3b3ff"></i>AI 实时提示</div>
+      <div class="hint v"><i data-ic="sparkles"></i><span>客户关注利率 → 推荐「限时优惠方案」</span></div>
+      <div class="hint a" data-in="2+2.4"><i data-ic="alert"></i><span>合规提醒：请勿承诺审批结果或收益</span></div>
+    </div>
+    <div class="card" data-in="3+0.4" data-a="right" style="left:1272px;top:110px;width:560px">
+      <div class="ct"><i data-ic="sparkles" style="color:#c3b3ff"></i>AI 通话小结<span class="tag">通话 03:12 · 14:36</span></div>
+      <dl class="kv">
+        <dt>摘要</dt><dd data-type="3+0.9" data-cps="22">客户关注首套房贷利率，计划周四下午到店详谈。</dd>
+        <dt>意向</dt><dd><span class="chip g" data-in="3+1.8" data-a="pop">高意向</span></dd>
+        <dt>标签</dt><dd><div class="chips" style="margin-top:0"><span class="chip b" data-in="3+2.0" data-a="pop">房贷</span><span class="chip v" data-in="3+2.15" data-a="pop">VIP</span><span class="chip" data-in="3+2.3" data-a="pop">周四到店</span></div></dd>
+      </dl>
+      <div class="todo" data-in="3+2.6"><i data-ic="checksq"></i>周四 15:00 到店面谈（已加入日程）</div>
+      <div class="todo" data-in="3+2.9"><i data-ic="checksq"></i>发送利率方案 PDF</div>
+      <div class="sync" data-in="3+3.6" data-sfx="success"><i data-ic="checkcircle"></i>已同步至管理台 · 客户档案已更新</div>
+    </div>
+  </section>
+
+  <!-- ================= 02 AI 智能体 ================= -->
+  <section class="scene" id="s-agent">
+    <div class="chap">
+      <div data-in="s+0.2" class="kicker"><span class="no">02</span>AI 智能体</div>
+      <div data-in="s+0.4" class="h2">重复的沟通<br>交给 AI 先跑一步</div>
+      <ul class="pts">
+        <li data-in="1+0" data-on="1+0,1+3"><div class="ib"><i data-ic="layers"></i></div><div><b>外呼 / 消息任务</b><span>一键创建，批量触达</span></div></li>
+        <li data-in="1+3" data-on="1+3,2+0"><div class="ib"><i data-ic="headset"></i></div><div><b>自然语音对话</b><span>实时理解，识别客户意向</span></div></li>
+        <li data-in="2+0" data-on="2+0,3+0"><div class="ib"><i data-ic="phonefwd"></i></div><div><b>智能转人工</b><span>高意向自动转接，上下文随行</span></div></li>
+        <li data-in="3+0" data-on="3+0"><div class="ib"><i data-ic="trend"></i></div><div><b>人效倍增</b><span>员工只跟进最有价值的客户</span></div></li>
+      </ul>
+    </div>
+    <div class="phone" data-in="s+0" data-a="right" style="left:800px;top:100px">
+      <div class="screen">
+        <div class="scr" data-in="s+0" data-a="none" data-out="1+2.9">
+          <div class="ah">新建 AI 任务</div>
+          <div class="tabs"><span class="on">AI 外呼</span><span>AI 消息</span></div>
+          <div class="acard" data-in="0+0.4"><div class="lab">任务名称</div><div class="val">12 月账单提醒</div></div>
+          <div class="acard" data-in="0+0.6"><div class="lab">目标客户</div><div class="val">128 位 · 标签「账单日 12/15」</div></div>
+          <div class="acard" data-in="0+0.8"><div class="lab">话术与知识库</div><div class="val">账单提醒 · 标准版（含分期答疑）</div></div>
+          <div class="acard" data-in="0+1.0"><div class="lab">拨打时段</div><div class="val">10:00–18:00 · 未接通 30 分钟后重拨</div></div>
+          <div class="acard" data-in="0+1.2"><div class="lab">转人工规则</div><div class="val">高意向 / 投诉倾向 / 客户要求人工</div></div>
+          <div style="position:absolute;left:16px;right:16px;bottom:34px" data-in="0+1.4"><div class="btn" id="agent-start" data-sfx="tap" data-sfx-at="1+2.2"><i data-ic="play"></i>启动任务</div></div>
+        </div>
+        <div class="scr" data-in="1+2.9" data-a="slide">
+          <div class="ah">12 月账单提醒<span class="sub">AI 外呼 · 进行中</span></div>
+          <div class="acard" style="display:flex;align-items:center;gap:16px">
+            <svg width="130" height="130" viewBox="0 0 130 130"><circle cx="65" cy="65" r="54" stroke="#e8edf7" stroke-width="12" fill="none"/><circle id="agent-ring" cx="65" cy="65" r="54" stroke="url(#gr1)" stroke-width="12" fill="none" stroke-linecap="round" transform="rotate(-90 65 65)" stroke-dasharray="339.3" stroke-dashoffset="339.3"/><defs><linearGradient id="gr1"><stop offset="0" stop-color="#3366ff"/><stop offset="1" stop-color="#2bd4c5"/></linearGradient></defs><text id="agent-pct" x="65" y="74" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">0%</text></svg>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;flex:1">
+              <div><div class="lab">已拨</div><div class="val" id="ag-n1" style="font-size:24px">0</div></div>
+              <div><div class="lab">接通</div><div class="val" id="ag-n2" style="font-size:24px">0</div></div>
+              <div><div class="lab">有意向</div><div class="val" id="ag-n3" style="font-size:24px;color:#15803d">0</div></div>
+              <div><div class="lab">转人工</div><div class="val" id="ag-n4" style="font-size:24px;color:#6d4ae0">0</div></div>
+            </div>
+          </div>
+          <div style="padding:6px 20px 4px;font-size:14px;color:var(--p-muted)">实时结果</div>
+          <div class="li" data-in="1+3.6"><div class="av c3">张</div><div><div class="nm">张**</div><div class="ds">已承诺 12/14 前还款</div></div><div class="tm"><span class="pchip g">完成</span></div></div>
+          <div class="li" data-in="1+4.6"><div class="av c4">李</div><div><div class="nm">李**</div><div class="ds">未接通 · 30 分钟后重拨</div></div><div class="tm"><span class="pchip">重拨</span></div></div>
+          <div class="li" data-in="2+0.6"><div class="av c5">黄</div><div><div class="nm">黄**</div><div class="ds">咨询分期 · 已转接李明</div></div><div class="tm"><span class="pchip v">转人工</span></div></div>
+          <div class="li" data-in="2+2.6"><div class="av c6">赵</div><div><div class="nm">赵**</div><div class="ds">已发送还款链接（短信）</div></div><div class="tm"><span class="pchip g">完成</span></div></div>
+          <div class="li" data-in="3+0.6"><div class="av c2">吴</div><div><div class="nm">吴**</div><div class="ds">要求明天上午再联系</div></div><div class="tm"><span class="pchip a">预约</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-in="0+0.8" data-a="right" data-out="1+2.9" style="left:1272px;top:110px;width:560px">
+      <div class="ct"><i data-ic="bot" style="color:#c3b3ff"></i>智能体模板<span class="tag">按业务配置</span></div>
+      <div class="arow" data-in="0+1.1"><i data-ic="headset" style="color:#c3b3ff"></i><span>外呼 · 账单提醒</span><span class="chip g">运行中</span></div>
+      <div class="arow" data-in="0+1.3"><i data-ic="headset" style="color:#c3b3ff"></i><span>外呼 · 新客回访</span><span class="chip">待启动</span></div>
+      <div class="arow" data-in="0+1.5"><i data-ic="message" style="color:#7aa2ff"></i><span>消息 · 续保提醒（短信 / IM）</span><span class="chip g">运行中</span></div>
+      <div class="arow" data-in="0+1.7"><i data-ic="message" style="color:#7aa2ff"></i><span>消息 · 活动邀约</span><span class="chip">草稿</span></div>
+      <div class="foot" data-in="0+2.0">话术、知识库、拨打策略、转人工规则均可配置</div>
+    </div>
+    <div class="card" data-in="1+3.2" data-a="right" style="left:1272px;top:110px;width:560px">
+      <div class="ct"><i data-ic="bot" style="color:#c3b3ff"></i>AI 坐席 · 通话实况<span class="tag" id="ag-ctimer">黄** · 00:12</span></div>
+      <div class="wave" id="agent-wave" style="justify-content:flex-start;margin-top:12px;height:36px"></div>
+      <div class="bub ai" data-in="1+3.6"><small>AI 坐席</small>黄先生您好，我是云帆金融的智能助理，提醒您本期账单将于 12 月 15 日到期。</div>
+      <div class="bub c" data-in="1+5.2" style="margin-left:auto"><small>客户 · 黄**</small>我这个月手头有点紧，能分期吗？</div>
+      <div class="bub ai" data-in="2+0.2"><small>AI 坐席</small>可以的，我马上为您转接专属顾问，请稍等。</div>
+    </div>
+    <div class="card" data-in="2+1.6" data-a="up" data-sfx="ding" style="left:1272px;top:640px;width:560px;border-color:rgba(139,108,255,.6)">
+      <div class="ct"><i data-ic="phonefwd" style="color:#c3b3ff"></i>AI 转接给你<span class="tag">李明 · 工作手机</span></div>
+      <div style="font-size:21px;line-height:1.6;margin-top:12px;color:#e6ebff">黄** · 意向：<b style="color:#c3b3ff">申请分期</b><br><span style="color:var(--muted);font-size:19px">已识别：资金周转紧张，希望分 6 期；身份已核验</span></div>
+      <div style="display:flex;gap:12px;margin-top:14px"><span class="chip g" style="font-size:19px;padding:7px 22px">接听</span><span class="chip" style="font-size:19px;padding:7px 22px">稍后回电</span></div>
+    </div>
+  </section>
+
+  <!-- ================= 03 eKYC ================= -->
+  <section class="scene" id="s-ekyc">
+    <div class="chap">
+      <div data-in="s+0.2" class="kicker"><span class="no">03</span>eKYC 身份认证</div>
+      <div data-in="s+0.4" class="h2">随时随地<br>完成客户身份认证</div>
+      <ul class="pts">
+        <li data-in="1+0" data-on="1+0,2+0"><div class="ib"><i data-ic="idcard"></i></div><div><b>证件识别</b><span>拍摄证件，OCR 自动提取信息</span></div></li>
+        <li data-in="2+0" data-on="2+0,3+0"><div class="ib"><i data-ic="scanface"></i></div><div><b>活体检测 + 人脸比对</b><span>防翻拍、防冒用</span></div></li>
+        <li data-in="3+0" data-on="3+0,3+3"><div class="ib"><i data-ic="pen"></i></div><div><b>电子签署授权</b><span>客户在手机上完成签署</span></div></li>
+        <li data-in="3+3" data-on="3+3"><div class="ib"><i data-ic="shieldck"></i></div><div><b>报告归档，全程可追溯</b><span>认证结果写入客户档案</span></div></li>
+      </ul>
+    </div>
+    <div class="phone" data-in="s+0" data-a="right" style="left:800px;top:100px">
+      <div class="screen">
+        <div class="scr dark" data-in="s+0" data-a="none" data-out="2+0" style="background:#0b0f1c;color:#fff">
+          <div class="ah" style="color:#fff">身份认证<span class="sub" style="color:#9aa6c4">步骤 1/3 · 证件</span></div>
+          <div style="display:flex;gap:6px;padding:0 20px"><b style="flex:1;height:4px;border-radius:2px;background:#4c7dff"></b><b style="flex:1;height:4px;border-radius:2px;background:#2a3350"></b><b style="flex:1;height:4px;border-radius:2px;background:#2a3350"></b></div>
+          <div style="position:relative;margin:40px auto 0;width:340px;height:230px">
+            <div class="idc" style="position:absolute;left:5px;top:11px"></div>
+            <div style="position:absolute;inset:0;border-radius:16px;box-shadow:0 0 0 2000px rgba(0,0,0,.35)"></div>
+            <svg style="position:absolute;inset:-6px;width:352px;height:242px" viewBox="0 0 352 242" fill="none" stroke="#7fe8dc" stroke-width="5" stroke-linecap="round"><path d="M4 40V14Q4 4 14 4h26M312 4h26q10 0 10 10v26M348 202v26q0 10-10 10h-26M40 238H14Q4 238 4 228v-26"/></svg>
+            <div id="ek-scan" style="position:absolute;left:6px;right:6px;top:0;height:3px;background:linear-gradient(90deg,transparent,#2bd4c5,transparent);box-shadow:0 0 18px #2bd4c5"></div>
+            <div data-in="1+1.4" data-a="pop" style="position:absolute;left:50%;top:50%;margin:-32px 0 0 -100px;width:200px;height:64px;border-radius:16px;background:rgba(34,197,94,.92);display:flex;align-items:center;justify-content:center;gap:8px;font-size:21px;font-weight:700"><i data-ic="check"></i>识别成功</div>
+          </div>
+          <div style="text-align:center;margin-top:44px;font-size:16px;opacity:.75">请将证件正面放入框内，保持光线充足</div>
+          <div style="position:absolute;left:50%;bottom:60px;margin-left:-40px;width:80px;height:80px;border-radius:50%;border:5px solid #fff;display:grid;place-items:center"><div style="width:62px;height:62px;border-radius:50%;background:#fff"></div></div>
+        </div>
+        <div class="scr" data-in="2+0" data-a="slide" data-out="3+0" id="ek-live">
+          <div class="ah">活体检测<span class="sub">步骤 2/3</span></div>
+          <div style="display:flex;gap:6px;padding:0 20px"><b style="flex:1;height:4px;border-radius:2px;background:#3366ff"></b><b style="flex:1;height:4px;border-radius:2px;background:#3366ff"></b><b style="flex:1;height:4px;border-radius:2px;background:#dfe5f1"></b></div>
+          <div style="position:relative;width:270px;height:270px;margin:56px auto 0">
+            <svg width="270" height="270" style="position:absolute;inset:0"><circle cx="135" cy="135" r="128" stroke="#e3e9f5" stroke-width="8" fill="none"/><circle id="ek-ring" cx="135" cy="135" r="128" stroke="#22c55e" stroke-width="8" fill="none" stroke-linecap="round" transform="rotate(-90 135 135)" stroke-dasharray="804.2" stroke-dashoffset="804.2"/></svg>
+            <div style="position:absolute;left:15px;top:15px;width:240px;height:240px;border-radius:50%;overflow:hidden" data-av="live"></div>
+          </div>
+          <div style="position:relative;height:40px;margin-top:34px;text-align:center;font-size:24px;font-weight:700">
+            <div style="position:absolute;inset:0" data-in="2+0.1" data-out="2+1.2" data-a="fade">请缓慢眨眼</div>
+            <div style="position:absolute;inset:0" data-in="2+1.3" data-out="2+2.2" data-a="fade">请向左转头</div>
+            <div style="position:absolute;inset:0;color:#16a34a" data-in="2+2.3" data-a="pop">✓ 活体检测通过</div>
+          </div>
+          <div style="text-align:center;font-size:14px;color:var(--p-muted);margin-top:12px">动作 + 炫彩检测 · 防翻拍 · 防合成</div>
+          <div class="acard" style="position:absolute;left:0;right:0;bottom:30px;font-size:13px;color:var(--p-muted);display:flex;gap:8px;align-items:center"><i data-ic="lock" style="color:#3366ff;font-size:16px"></i>人脸信息仅用于本次身份核验，全程加密</div>
+        </div>
+        <div class="scr" data-in="3+0" data-a="slide" data-out="3+3">
+          <div class="ah">电子授权书<span class="sub">步骤 3/3</span></div>
+          <div class="acard" style="font-size:14px;line-height:1.75;color:var(--p-ink2)">本人 <b>陈晓雨</b> 同意云帆金融收集、核验本人身份信息，用于开户及风险评估，并知悉通话将被录音。授权有效期至业务结束后 5 年。<div style="height:8px;background:#eef1f7;border-radius:4px;margin-top:10px"></div><div style="height:8px;background:#eef1f7;border-radius:4px;margin-top:8px;width:70%"></div></div>
+          <div class="acard"><div class="lab">请在下方签名</div>
+            <svg viewBox="0 0 300 120" style="width:100%;height:150px;margin-top:6px;background:#f8fafc;border-radius:12px;border:1.5px dashed #cbd5e1"><path data-draw="3+0.5" data-dd="1.6" d="M24 82 C 34 40, 58 22, 62 52 S 52 96, 74 74 S 96 34, 104 58 S 112 92, 130 66 S 150 40, 160 60 C 166 74, 176 80, 186 62 S 204 38, 214 56 S 230 84, 252 58 S 270 44, 282 50" stroke="#0f172a" stroke-width="3.2" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <div style="position:absolute;left:16px;right:16px;bottom:34px"><div class="btn" id="ek-sign" data-sfx="tap" data-sfx-at="3+2.4">确认签署</div></div>
+        </div>
+        <div class="scr" data-in="3+3" data-a="slide">
+          <div style="text-align:center;margin-top:90px" data-in="3+3.2" data-a="pop"><div style="width:120px;height:120px;border-radius:50%;background:#22c55e;margin:0 auto;display:grid;place-items:center;color:#fff;font-size:64px"><i data-ic="check"></i></div></div>
+          <div style="text-align:center;font-size:30px;font-weight:700;margin-top:26px">认证完成</div>
+          <div class="acard" style="margin-top:26px"><div class="row" style="justify-content:space-between;font-size:16px"><span class="lab" style="font-size:15px">客户</span><b>陈晓雨</b></div><div class="row" style="justify-content:space-between;font-size:16px;margin-top:10px"><span class="lab" style="font-size:15px">人脸比对</span><b style="color:#15803d">98.6% 通过</b></div><div class="row" style="justify-content:space-between;font-size:16px;margin-top:10px"><span class="lab" style="font-size:15px">活体检测</span><b style="color:#15803d">通过</b></div><div class="row" style="justify-content:space-between;font-size:16px;margin-top:10px"><span class="lab" style="font-size:15px">电子签署</span><b style="color:#15803d">已完成</b></div></div>
+          <div class="acard" style="font-size:14px;color:var(--p-muted)">报告编号 RPT-20261208-0168<br>已归档至客户档案 · 哈希存证</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-in="1+0.9" data-a="right" style="left:1272px;top:100px;width:560px">
+      <div class="ct"><i data-ic="idcard" style="color:#7fe8dc"></i>OCR 识别结果<span class="tag">用时 0.8 秒</span></div>
+      <dl class="kv">
+        <dt>姓名</dt><dd data-type="1+1.1">陈晓雨</dd>
+        <dt>性别</dt><dd data-type="1+1.3">女</dd>
+        <dt>出生日期</dt><dd data-type="1+1.4" data-cps="30">1994-05-12</dd>
+        <dt>证件号码</dt><dd data-type="1+1.6" data-cps="40">3301 06** **** **2468</dd>
+        <dt>有效期</dt><dd data-type="1+1.9" data-cps="40">2021-05-12 至 2031-05-12</dd>
+      </dl>
+    </div>
+    <div class="card" data-in="0+1.2" data-a="right" data-out="2+1.2" style="left:1272px;top:470px;width:560px">
+      <div class="ct"><i data-ic="shieldck" style="color:#7fe8dc"></i>认证流程<span class="tag">全程约 1 分钟</span></div>
+      <div style="display:flex;justify-content:space-between;margin-top:22px;position:relative">
+        <div style="position:absolute;left:36px;right:36px;top:27px;height:2px;background:rgba(255,255,255,.12)"></div>
+        <div data-in="0+1.5" style="width:90px;text-align:center;position:relative"><div class="ti b" style="width:56px;height:56px;margin:0 auto;font-size:26px;background:#1d2a55"><i data-ic="idcard"></i></div><div style="font-size:17px;margin-top:8px">证件 OCR</div></div>
+        <div data-in="0+1.8" style="width:90px;text-align:center;position:relative"><div class="ti v" style="width:56px;height:56px;margin:0 auto;font-size:26px;background:#2a2457"><i data-ic="scanface"></i></div><div style="font-size:17px;margin-top:8px">活体检测</div></div>
+        <div data-in="0+2.1" style="width:90px;text-align:center;position:relative"><div class="ti c" style="width:56px;height:56px;margin:0 auto;font-size:26px;background:#123d48"><i data-ic="users"></i></div><div style="font-size:17px;margin-top:8px">人脸比对</div></div>
+        <div data-in="0+2.4" style="width:90px;text-align:center;position:relative"><div class="ti a" style="width:56px;height:56px;margin:0 auto;font-size:26px;background:#3d3020"><i data-ic="pen"></i></div><div style="font-size:17px;margin-top:8px">电子签署</div></div>
+        <div data-in="0+2.7" style="width:90px;text-align:center;position:relative"><div class="ti g" style="width:56px;height:56px;margin:0 auto;font-size:26px;background:#163a2a"><i data-ic="doc"></i></div><div style="font-size:17px;margin-top:8px">报告归档</div></div>
+      </div>
+      <div class="foot" data-in="0+3.0">离线也可采集，联网后自动上传核验</div>
+    </div>
+    <div class="card" data-in="2+1.6" data-a="right" style="left:1272px;top:470px;width:560px">
+      <div class="ct"><i data-ic="scanface" style="color:#7fe8dc"></i>人脸比对<span class="tag">活体 + 1:1 比对</span></div>
+      <div style="display:flex;align-items:center;gap:22px;margin-top:16px">
+        <div style="text-align:center"><div style="width:104px;height:124px;border-radius:12px;overflow:hidden" data-av="id"></div><div style="font-size:16px;color:var(--muted);margin-top:6px">证件照</div></div>
+        <div style="flex:1;text-align:center"><div style="font-size:52px;font-weight:700;color:#4ade80"><span data-count="2+1.9" data-to="98.6" data-fmt="f1" data-cd="1.2">0</span><small style="font-size:26px">%</small></div><div style="font-size:16px;color:var(--muted)">相似度</div></div>
+        <div style="text-align:center"><div style="width:104px;height:124px;border-radius:12px;overflow:hidden" data-av="cam"></div><div style="font-size:16px;color:var(--muted);margin-top:6px">现场照</div></div>
+      </div>
+      <div class="chips"><span class="chip g">活体检测 通过</span><span class="chip g">防翻拍 通过</span><span class="chip">设备指纹 已记录</span></div>
+    </div>
+    <div class="card" data-in="3+3.3" data-a="up" data-sfx="success" style="left:1272px;top:784px;width:560px;padding:18px 24px;border-color:rgba(34,197,94,.5)">
+      <div class="ct" style="font-size:21px"><i data-ic="shieldck" style="color:#4ade80"></i>认证报告已归档<span class="tag">RPT-20261208-0168</span></div>
+    </div>
+  </section>
+
+  <!-- ================= 04 文档与流程 ================= -->
+  <section class="scene" id="s-flow">
+    <div class="chap">
+      <div data-in="s+0.2" class="kicker"><span class="no">04</span>文档与内部流程</div>
+      <div data-in="s+0.4" class="h2">说一句话<br>办完内部流程</div>
+      <ul class="pts">
+        <li data-in="1+0" data-on="1+0,1+2.4"><div class="ib"><i data-ic="mic"></i></div><div><b>语音指令</b><span>AI 理解意图，自动执行</span></div></li>
+        <li data-in="1+2.4" data-on="1+2.4,2+0"><div class="ib"><i data-ic="doc"></i></div><div><b>自动生成文档</b><span>拜访纪要、报价单、日报</span></div></li>
+        <li data-in="2+0" data-on="2+0,3+0"><div class="ib"><i data-ic="receipt"></i></div><div><b>票据识别 · 报销审批</b><span>识别票据，一键提交</span></div></li>
+        <li data-in="3+0" data-on="3+0"><div class="ib"><i data-ic="sparkles"></i></div><div><b>专注客户</b><span>琐事交给 AI</span></div></li>
+      </ul>
+    </div>
+    <div class="phone" data-in="s+0" data-a="right" style="left:800px;top:100px">
+      <div class="screen">
+        <div class="scr" style="background:#f3f5fa">
+          <div class="ah"><div class="logo" style="width:38px;height:38px;font-size:20px;box-shadow:none"><i data-ic="sparkles"></i></div>AI 助理<span class="sub">工作空间</span></div>
+          <div style="padding:6px 16px;display:flex;flex-direction:column;gap:10px">
+            <div data-in="1+0" style="align-self:flex-end;max-width:84%;background:#3366ff;color:#fff;border-radius:18px 18px 4px 18px;padding:12px 14px">
+              <div style="display:flex;align-items:center;gap:8px"><i data-ic="mic" style="font-size:16px"></i><div class="wave" id="flow-wave" style="margin:0;height:22px;gap:3px"></div><span style="font-size:13px;opacity:.8">0:07</span></div>
+              <div data-type="1+0.3" data-cps="20" style="font-size:15px;line-height:1.55;margin-top:6px">帮我把今天拜访王总的内容整理成纪要，再把这张打车票报销了。</div>
+            </div>
+            <div data-in="1+0.5" style="align-self:flex-end;display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:8px 12px;font-size:14px"><div style="width:36px;height:44px;border-radius:6px;background:#fff7e6;border:1px solid #fde1a6;display:grid;place-items:center;color:#d97706"><i data-ic="receipt"></i></div><div><b>出租车票.jpg</b><div style="color:var(--p-muted);font-size:12px">¥86.00 · 12/08</div></div></div>
+            <div data-in="1+2.0" data-out="1+2.6" data-a="fade" style="align-self:flex-start;background:#fff;border-radius:18px;padding:12px 16px;display:flex;gap:6px" id="flow-dots"><b style="width:8px;height:8px;border-radius:50%;background:#94a3b8"></b><b style="width:8px;height:8px;border-radius:50%;background:#94a3b8"></b><b style="width:8px;height:8px;border-radius:50%;background:#94a3b8"></b></div>
+            <div data-in="1+2.6" style="align-self:flex-start;max-width:90%;background:#fff;border-radius:18px 18px 18px 4px;padding:12px 14px;font-size:15px;line-height:1.55">好的，已为你完成 2 件事：</div>
+            <div data-in="1+3.0" style="align-self:flex-start;width:92%;background:#fff;border-radius:16px;padding:12px 14px;display:flex;gap:12px;align-items:center;border:1.5px solid #ffe0c2"><div style="width:44px;height:44px;border-radius:12px;background:#fff1e6;color:#ea580c;display:grid;place-items:center;font-size:22px;flex:none"><i data-ic="doc"></i></div><div><div style="font-size:15px;font-weight:700">拜访纪要 · 王建国</div><div style="font-size:12px;color:var(--p-muted)">已保存到客户档案 · 可编辑</div></div></div>
+            <div data-in="2+0.6" style="align-self:flex-start;width:92%;background:#fff;border-radius:16px;padding:12px 14px;display:flex;gap:12px;align-items:center;border:1.5px solid #fde7a8"><div style="width:44px;height:44px;border-radius:12px;background:#fff7e0;color:#d97706;display:grid;place-items:center;font-size:22px;flex:none"><i data-ic="receipt"></i></div><div><div style="font-size:15px;font-weight:700">报销单 · 交通费 ¥86.00</div><div style="font-size:12px;color:var(--p-muted)">票据已识别 · 已提交 刘洋 审批</div></div></div>
+            <div data-in="3+0.4" style="align-self:flex-start;width:92%;background:#e7f8ee;color:#15803d;border-radius:14px;padding:10px 14px;font-size:14px;font-weight:700;display:flex;gap:8px;align-items:center"><i data-ic="checkcircle"></i>刘洋 已批准你的报销</div>
+          </div>
+          <div style="position:absolute;left:16px;right:16px;bottom:28px;height:56px;border-radius:18px;background:#fff;display:flex;align-items:center;gap:10px;padding:0 8px 0 18px;color:var(--p-muted);font-size:15px;box-shadow:0 2px 10px rgba(15,23,42,.06)">按住说话，或输入指令…<div style="margin-left:auto;width:42px;height:42px;border-radius:12px;background:#3366ff;color:#fff;display:grid;place-items:center;font-size:20px"><i data-ic="mic"></i></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card" data-in="1+3.2" data-a="right" style="left:1272px;top:100px;width:560px">
+      <div class="ct"><i data-ic="doc" style="color:#fdba74"></i>拜访纪要<span class="tag">AI 生成 · 可编辑</span></div>
+      <dl class="kv" style="grid-template-columns:90px 1fr">
+        <dt>客户</dt><dd>王建国（VIP）</dd>
+        <dt>时间</dt><dd>2026-12-08 14:00 · 客户公司</dd>
+        <dt>要点</dt><dd><div data-type="1+3.6" data-cps="22">1. 关注首套房贷利率与限时优惠</div><div data-type="1+4.6" data-cps="22">2. 预算约 200 万，倾向 30 年期</div><div data-type="2+0.0" data-cps="22">3. 周四 15:00 到店面签</div></dd>
+        <dt>下一步</dt><dd data-in="2+0.8">发送利率方案 · 准备面签材料</dd>
+      </dl>
+    </div>
+    <div class="card" data-in="2+1.2" data-a="up" style="left:1272px;top:580px;width:560px">
+      <div class="ct"><i data-ic="checksq" style="color:#fcd34d"></i>移动管理端 · 待审批<span class="tag">主管 刘洋</span></div>
+      <div style="font-size:22px;margin-top:14px">李明 提交报销 · 交通费 <b>¥86.00</b></div>
+      <div style="font-size:18px;color:var(--muted);margin-top:4px">票据真伪已核验 · 关联拜访：王建国</div>
+      <div style="position:relative;height:50px;margin-top:16px">
+        <div data-out="3+0.2" style="position:absolute;inset:0;display:flex;gap:12px"><span class="chip" style="font-size:19px;padding:9px 26px">驳回</span><span class="chip b" style="font-size:19px;padding:9px 26px;background:#3366ff;color:#fff">批准</span></div>
+        <div data-in="3+0.3" data-a="pop" data-sfx="success" style="position:absolute;inset:0;display:flex;align-items:center;gap:10px;color:#4ade80;font-size:22px;font-weight:700"><i data-ic="checkcircle"></i>已批准 · 已同步财务系统</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05 管理台 ================= -->
+  <section class="scene" id="s-console">
+    <div class="win" data-in="s+0" data-a="rise" data-d="0.9" style="left:70px;top:64px;width:1780px;height:870px">
+      <div class="bar"><span class="tl" style="background:#ff5f57"></span><span class="tl" style="background:#febc2e"></span><span class="tl" style="background:#28c840"></span><div class="url"><i data-ic="lock" style="font-size:13px"></i>AgentPhone 管理台 · 云帆金融（演示租户）</div></div>
+      <div class="side">
+        <div class="lg"><div class="logo" style="width:34px;height:34px;font-size:18px;box-shadow:none"><i data-ic="phonespark"></i></div>AgentPhone</div>
+        <div class="nav" data-nav="0"><div class="hl"></div><i data-ic="chart"></i>团队总览</div>
+        <div class="nav"><div class="hl" style="opacity:0"></div><i data-ic="headset"></i>实时监控</div>
+        <div class="nav" data-nav="1"><div class="hl"></div><i data-ic="search"></i>会话记录</div>
+        <div class="nav"><div class="hl" style="opacity:0"></div><i data-ic="checksq"></i>AI 质检</div>
+        <div class="nav" data-nav="2"><div class="hl"></div><i data-ic="alert"></i>风险预警<span class="bd">3</span></div>
+        <div class="nav" data-nav="3"><div class="hl"></div><i data-ic="users"></i>客户资产</div>
+        <div class="nav"><div class="hl" style="opacity:0"></div><i data-ic="bot"></i>智能体任务</div>
+        <div class="nav" data-nav="4"><div class="hl"></div><i data-ic="smartphone"></i>设备管理</div>
+        <div class="nav"><div class="hl" style="opacity:0"></div><i data-ic="gear"></i>系统设置</div>
+        <div style="position:absolute;left:22px;right:22px;bottom:24px;font-size:13px;color:#64748b;line-height:1.6">主管 · 刘洋<br>零售信贷部 · 42 人</div>
+      </div>
+      <div class="main">
+        <!-- 总览 -->
+        <div class="view" data-in="s+0.3" data-a="fade" data-out="1+0">
+          <div class="vh"><h3>团队总览</h3><span class="ds">今日 · 截至 14:36</span><span class="r"><span class="demo">演示数据</span>零售信贷部</span></div>
+          <div class="kpis">
+            <div class="kpi"><div class="l"><i data-ic="phone"></i>今日通话</div><div class="v"><span data-count="0+0.2" data-to="1286">0</span></div><div class="d">较昨日 +12%</div></div>
+            <div class="kpi"><div class="l"><i data-ic="clock"></i>有效沟通时长</div><div class="v"><span data-count="0+0.3" data-to="312">0</span><small>小时</small></div><div class="d">人均 7.4 小时</div></div>
+            <div class="kpi"><div class="l"><i data-ic="bot"></i>AI 外呼</div><div class="v"><span data-count="0+0.4" data-to="4520">0</span></div><div class="d">接通率 71%</div></div>
+            <div class="kpi"><div class="l"><i data-ic="scanface"></i>eKYC 完成</div><div class="v"><span data-count="0+0.5" data-to="168">0</span></div><div class="d">通过率 96%</div></div>
+            <div class="kpi rk"><div class="l"><i data-ic="alert"></i>风险预警</div><div class="v"><span data-count="0+0.6" data-to="7">0</span></div><div class="d">待处理 3</div></div>
+          </div>
+          <div class="panel" style="left:30px;top:226px;width:930px;height:350px">
+            <div class="pt">通话量趋势（按小时）<span class="lg2"><span><b style="background:#2bd4c5"></b>AI 外呼</span><span><b style="background:#3366ff"></b>员工通话</span></span></div>
+            <svg id="chart" width="890" height="290" style="margin-top:6px"></svg>
+          </div>
+          <div class="panel" style="left:980px;top:226px;width:508px;height:350px">
+            <div class="pt">团队排行<span class="lg2">按有效沟通</span></div>
+            <table class="t">
+              <tr><th>员工</th><th>通话</th><th>时长</th><th>质检分</th></tr>
+              <tr data-in="0+1.0"><td><b>李明</b></td><td><span class="mbar"><b style="width:96%"></b></span>128</td><td>6.2h</td><td style="color:#16a34a;font-weight:700">96</td></tr>
+              <tr data-in="0+1.15"><td><b>孙婷</b></td><td><span class="mbar"><b style="width:88%"></b></span>117</td><td>5.8h</td><td style="color:#16a34a;font-weight:700">94</td></tr>
+              <tr data-in="0+1.3"><td><b>周立</b></td><td><span class="mbar"><b style="width:80%"></b></span>104</td><td>5.1h</td><td style="color:#16a34a;font-weight:700">91</td></tr>
+              <tr data-in="0+1.45"><td><b>吴昊</b></td><td><span class="mbar"><b style="width:72%"></b></span>92</td><td>4.6h</td><td style="color:#16a34a;font-weight:700">93</td></tr>
+              <tr data-in="0+1.6"><td><b>张伟</b></td><td><span class="mbar"><b style="width:70%;background:#ef4444"></b></span>98</td><td>4.4h</td><td style="color:#dc2626;font-weight:700">72</td></tr>
+            </table>
+          </div>
+          <div class="panel feed" style="left:30px;top:594px;width:1458px;height:196px">
+            <div class="pt">实时动态</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:40px">
+              <div class="fi" data-in="0+2.0"><i data-ic="sparkles" style="color:#3366ff"></i>李明 · 王建国 通话小结已生成 · 意向高<em>14:36</em></div>
+              <div class="fi" data-in="0+2.4"><i data-ic="bot" style="color:#6d4ae0"></i>AI 外呼「12 月账单提醒」进度 64% · 转人工 5<em>14:35</em></div>
+              <div class="fi" data-in="0+2.8"><i data-ic="scanface" style="color:#0d9488"></i>陈晓雨 eKYC 认证通过 · 报告已归档<em>14:31</em></div>
+              <div class="fi" data-in="0+3.2"><i data-ic="checkcircle" style="color:#16a34a"></i>刘洋 批准报销 ¥86.00 · 已同步财务<em>14:28</em></div>
+            </div>
+          </div>
+        </div>
+        <!-- 会话记录 -->
+        <div class="view" data-in="1+0" data-a="fade" data-out="2+0">
+          <div class="vh"><h3>会话记录</h3><span class="ds">通话 · 短信 · IM · 文档 全量可检索</span><span class="r"><span class="demo">演示数据</span></span></div>
+          <div style="position:absolute;left:30px;top:80px;width:900px">
+            <div class="search"><i data-ic="search"></i><span data-type="1+0.3" data-cps="6">利率</span><span class="caret"></span><span style="margin-left:auto;font-size:14px;color:var(--p-muted)">近 30 天 · 全部渠道</span></div>
+            <div style="display:flex;gap:8px;margin-top:14px"><span class="pchip" style="font-size:14px;padding:5px 12px;background:#0f172a;color:#fff">全部 37</span><span class="pchip" style="font-size:14px;padding:5px 12px">通话 21</span><span class="pchip" style="font-size:14px;padding:5px 12px">IM 9</span><span class="pchip" style="font-size:14px;padding:5px 12px">短信 4</span><span class="pchip" style="font-size:14px;padding:5px 12px">文档 3</span></div>
+            <div class="res" data-in="1+1.0" style="border:2px solid #c7d6ff"><div class="ty" style="background:#eef2ff;color:#3366ff"><i data-ic="phone"></i></div><div><div class="tt">李明 ↔ 王建国 · 通话 03:12</div><div class="ss">…目前首套<mark>利率</mark> 3.1%，本月还有限时优惠…</div></div><div class="sc">AI 质检<b>96</b></div></div>
+            <div class="res" data-in="1+1.3"><div class="ty" style="background:#e6faf7;color:#0d9488"><i data-ic="message"></i></div><div><div class="tt">孙婷 ↔ 林** · 工作 IM</div><div class="ss">…您关心的<mark>利率</mark>方案我整理好了，请查收…</div></div><div class="sc">AI 质检<b>94</b></div></div>
+            <div class="res" data-in="1+1.6"><div class="ty" style="background:#fff1e6;color:#ea580c"><i data-ic="doc"></i></div><div><div class="tt">李明 · 拜访纪要 · 王建国</div><div class="ss">1. 关注首套房贷<mark>利率</mark>与限时优惠…</div></div><div class="sc">文档<b style="color:#64748b;font-size:16px">AI 生成</b></div></div>
+            <div class="res" data-in="1+1.9"><div class="ty" style="background:#fff7e0;color:#d97706"><i data-ic="sms"></i></div><div><div class="tt">周立 → 赵** · 短信</div><div class="ss">…分期<mark>利率</mark>与手续费说明如下…</div></div><div class="sc">AI 质检<b>91</b></div></div>
+            <div class="res" data-in="1+2.2"><div class="ty" style="background:#eef2ff;color:#3366ff"><i data-ic="phone"></i></div><div><div class="tt">吴昊 ↔ 郑** · 通话 05:20</div><div class="ss">…这款产品的年化<mark>利率</mark>是…（已提示风险）</div></div><div class="sc">AI 质检<b>93</b></div></div>
+            <div class="res" data-in="1+2.5"><div class="ty" style="background:#e6faf7;color:#0d9488"><i data-ic="message"></i></div><div><div class="tt">李明 ↔ 王建国 · 工作 IM</div><div class="ss">…王先生，<mark>利率</mark>方案 PDF 已发送，请查收…</div></div><div class="sc">AI 质检<b>95</b></div></div>
+          </div>
+          <div class="panel" data-in="1+1.6" data-a="right" style="left:960px;top:80px;width:528px;height:700px">
+            <div class="pt"><i data-ic="play" style="color:#3366ff"></i>录音回放 · 李明 ↔ 王建国</div>
+            <svg id="ses-wave" width="488" height="70" style="margin-top:14px"></svg>
+            <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--p-muted)"><span id="ses-pos">00:41</span><span>03:12</span></div>
+            <div style="font-size:15px;line-height:1.7;margin-top:12px;color:var(--p-ink2)"><b style="color:var(--p-ink)">客户：</b>上次说的那个方案，现在利率是多少？<br><b style="color:var(--p-ink)">李明：</b>王先生，目前首套<mark>利率</mark> 3.1%，本月还有限时优惠…</div>
+            <div style="font-size:16px;font-weight:700;margin-top:20px">AI 质检</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;font-size:15px">
+              <div data-in="1+2.4" style="display:flex;gap:6px;align-items:center"><i data-ic="checkcircle" style="color:#16a34a"></i>开场白规范</div>
+              <div data-in="1+2.6" style="display:flex;gap:6px;align-items:center"><i data-ic="checkcircle" style="color:#16a34a"></i>身份核验</div>
+              <div data-in="1+2.8" style="display:flex;gap:6px;align-items:center"><i data-ic="checkcircle" style="color:#16a34a"></i>风险提示到位</div>
+              <div data-in="1+3.0" style="display:flex;gap:6px;align-items:center"><i data-ic="checkcircle" style="color:#16a34a"></i>无违规承诺</div>
+            </div>
+            <div data-in="1+3.3" style="margin-top:20px;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:#e7f8ee"><span style="font-size:40px;font-weight:700;color:#16a34a">96</span><span style="font-size:15px;color:#166534">质检得分 · 优秀<br>情绪：客户积极 · 员工平稳</span></div>
+            <div data-in="1+3.8" style="font-size:16px;font-weight:700;margin-top:22px">AI 摘要</div>
+            <div data-in="1+3.8" style="font-size:15px;line-height:1.7;margin-top:6px;color:var(--p-ink2)">客户关注首套房贷利率，计划周四到店面谈；员工已说明限时优惠并完成风险提示。</div>
+            <div data-in="1+4.1" style="display:flex;gap:8px;margin-top:12px"><span class="pchip" style="font-size:13px;padding:4px 10px">利率</span><span class="pchip" style="font-size:13px;padding:4px 10px">限时优惠</span><span class="pchip g" style="font-size:13px;padding:4px 10px">到店面谈</span><span class="pchip v" style="font-size:13px;padding:4px 10px">高意向</span></div>
+          </div>
+        </div>
+        <!-- 风险预警 -->
+        <div class="view" data-in="2+0" data-a="fade" data-out="3+0">
+          <div class="vh"><h3>风险预警</h3><span class="ds">AI 实时识别 · 今日 7 条 · 待处理 3</span><span class="r"><span class="demo">演示数据</span></span></div>
+          <div class="panel" style="left:30px;top:80px;width:600px;height:700px">
+            <div class="pt">今日预警</div>
+            <table class="t">
+              <tr><th>级别</th><th>类型</th><th>员工</th><th>时间</th></tr>
+              <tr style="background:#fff5f5"><td><span class="pchip r">高</span></td><td><b>疑似飞单</b></td><td>张伟</td><td>14:32</td></tr>
+              <tr><td><span class="pchip a">中</span></td><td>承诺收益</td><td>吴昊</td><td>13:50</td></tr>
+              <tr><td><span class="pchip a">中</span></td><td>客户投诉倾向</td><td>周立</td><td>11:22</td></tr>
+              <tr><td><span class="pchip">低</span></td><td>敏感信息外发</td><td>孙婷</td><td>10:05</td></tr>
+              <tr><td><span class="pchip">低</span></td><td>非工作时段外呼</td><td>王磊</td><td>09:12</td></tr>
+            </table>
+            <div style="font-size:16px;font-weight:700;margin-top:28px">规则命中 · 近 7 天</div>
+            <div class="hbar"><span>私下联系 / 交易</span><b style="width:260px"></b>12</div>
+            <div class="hbar"><span>违规承诺</span><b style="width:175px;background:#fb923c"></b>8</div>
+            <div class="hbar"><span>投诉倾向</span><b style="width:130px;background:#fbbf24"></b>6</div>
+            <div class="hbar"><span>敏感信息外发</span><b style="width:88px;background:#fbbf24"></b>4</div>
+            <div class="hbar"><span>辱骂 / 威胁</span><b style="width:44px;background:#fbbf24"></b>2</div>
+            <div style="font-size:14px;color:var(--p-muted);margin-top:22px;line-height:1.7">规则可按业务自定义：关键词 + 语义理解 + 行为（加好友、转账、导出）多维识别</div>
+          </div>
+          <div class="alert" data-in="2+0.5" data-a="right" data-sfx="alert" style="position:absolute;left:660px;top:80px;width:828px">
+            <div style="display:flex;align-items:center;gap:12px"><span class="lvl">高风险</span><span style="font-size:24px;font-weight:700">疑似飞单 · 引导客户私下联系</span><span style="margin-left:auto;font-size:14px;color:var(--p-muted)">14:32 · 实时</span></div>
+            <div style="font-size:15px;color:var(--p-muted);margin-top:8px">员工 张伟 · 工作电话 · 客户 林** · 通话 04:51</div>
+            <div style="margin-top:18px;padding:16px 18px;border-radius:12px;background:#f8fafc;font-size:18px;line-height:1.8">
+              <div><b>林**：</b>这个价格还是有点高啊。</div>
+              <div><b>张伟：</b>公司这边批不下来，<mark class="r">你加我私人微信</mark>，我<mark class="r">私下给你便宜点</mark>。</div>
+            </div>
+            <div class="hint r" style="margin-top:16px;font-size:16px;background:#fff1f1;color:#7f1d1d"><i data-ic="alert" style="color:#dc2626"></i><span>命中规则：引导添加私人联系方式、私下交易。置信度 0.94 · 已自动通知主管</span></div>
+            <div style="display:flex;gap:12px;margin-top:18px"><span class="abtn"><i data-ic="play"></i>回放录音</span><span class="abtn"><i data-ic="doc"></i>查看完整转写</span><span class="abtn r"><i data-ic="lock"></i>暂停外联权限</span><span class="abtn p" style="margin-left:auto">指派处理</span></div>
+          </div>
+          <div class="panel" data-in="2+3.2" data-a="up" style="left:660px;top:548px;width:828px;height:232px">
+            <div class="pt">近 7 天风险趋势<span class="lg2">高风险 · 中风险</span></div>
+            <svg id="risk-bars" width="788" height="160" style="margin-top:8px"></svg>
+          </div>
+        </div>
+        <!-- 客户资产 -->
+        <div class="view" data-in="3+0" data-a="fade" data-out="4+0">
+          <div class="vh"><h3>客户资产</h3><span class="ds">客户归属企业 · 号码脱敏显示 · 导出受控</span><span class="r"><span class="demo">演示数据</span></span></div>
+          <div class="panel" style="left:30px;top:80px;width:1458px;height:700px">
+            <table class="t" style="font-size:17px">
+              <tr><th>客户</th><th>手机号</th><th>归属员工</th><th>最近沟通</th><th>标签</th><th>沟通记录</th></tr>
+              <tr><td><b>王建国</b></td><td>138****6652</td><td>李明</td><td>今天 14:36 · 通话</td><td><span class="pchip v">VIP</span> <span class="pchip">房贷</span></td><td>23 条</td></tr>
+              <tr><td><b>陈晓雨</b></td><td>186****0419</td><td>李明</td><td>今天 14:31 · eKYC</td><td><span class="pchip g">已认证</span></td><td>6 条</td></tr>
+              <tr id="cus-r1"><td><b>赵磊</b></td><td>135****8830</td><td id="cus-o1">王磊</td><td>昨天 · 短信</td><td><span class="pchip a">账单</span></td><td>11 条</td></tr>
+              <tr id="cus-r2"><td><b>孙**</b></td><td>177****5521</td><td id="cus-o2">王磊</td><td>12/06 · IM</td><td><span class="pchip">保险</span></td><td>8 条</td></tr>
+              <tr><td><b>林**</b></td><td>139****2071</td><td>张伟</td><td>今天 14:32 · 通话</td><td><span class="pchip r">风险关注</span></td><td>15 条</td></tr>
+              <tr id="cus-r3"><td><b>何**</b></td><td>150****7316</td><td id="cus-o3">王磊</td><td>12/05 · 通话</td><td><span class="pchip">车贷</span></td><td>9 条</td></tr>
+              <tr><td><b>郑**</b></td><td>182****4408</td><td>孙婷</td><td>12/04 · IM</td><td><span class="pchip g">已认证</span></td><td>4 条</td></tr>
+              <tr id="cus-r4"><td><b>冯**</b></td><td>133****9025</td><td id="cus-o4">王磊</td><td>12/04 · 通话</td><td><span class="pchip">理财</span></td><td>7 条</td></tr>
+              <tr><td><b>黄**</b></td><td>158****3317</td><td>李明</td><td>今天 14:35 · AI 外呼</td><td><span class="pchip v">分期意向</span></td><td>3 条</td></tr>
+              <tr><td><b>许**</b></td><td>187****6620</td><td>周立</td><td>12/03 · 短信</td><td><span class="pchip a">账单</span></td><td>5 条</td></tr>
+              <tr id="cus-r5"><td><b>马**</b></td><td>136****1184</td><td id="cus-o5">王磊</td><td>12/02 · IM</td><td><span class="pchip">车贷</span></td><td>12 条</td></tr>
+              <tr><td><b>罗**</b></td><td>189****7752</td><td>吴昊</td><td>12/01 · 通话</td><td><span class="pchip g">已认证</span></td><td>6 条</td></tr>
+            </table>
+          </div>
+          <div class="alert" data-in="3+1.4" data-a="scale" style="position:absolute;left:520px;top:300px;width:600px;border-color:#c7d6ff;box-shadow:0 40px 80px -20px rgba(15,23,42,.45)">
+            <div style="display:flex;align-items:center;gap:10px;font-size:22px;font-weight:700"><i data-ic="transfer" style="color:#3366ff"></i>离职交接</div>
+            <div style="display:flex;align-items:center;gap:18px;margin-top:18px;font-size:20px"><div class="av c4">王</div><b>王磊</b><span style="color:var(--p-muted)">（已离职）</span><span style="font-size:26px;color:#3366ff">→</span><div class="av c1">李</div><b>李明</b></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px;font-size:16px;color:var(--p-ink2)"><span>客户 <b>326</b> 位</span><span>沟通记录 <b>1,024</b> 条</span><span>IM 会话 <b>12</b> 个</span><span>待办 <b>9</b> 项</span></div>
+            <div class="pbar" style="margin-top:18px"><b data-bar="3+2.2" data-to="1" data-bd="2.6"></b></div>
+            <div style="position:relative;height:30px;margin-top:12px;font-size:16px">
+              <div data-out="3+4.8" style="position:absolute;inset:0;color:var(--p-muted)">正在转移客户与历史记录…</div>
+              <div data-in="3+4.9" data-a="fade" data-sfx="success" style="position:absolute;inset:0;color:#16a34a;font-weight:700;display:flex;gap:6px;align-items:center"><i data-ic="checkcircle"></i>交接完成 · 客户与历史记录已全部转移，原账号已回收</div>
+            </div>
+          </div>
+        </div>
+        <!-- 设备管理 -->
+        <div class="view" data-in="4+0" data-a="fade">
+          <div class="vh"><h3>设备管理</h3><span class="ds">在线 238 / 240 · 工作应用合规 100%</span><span class="r"><span class="demo">演示数据</span></span></div>
+          <div style="position:absolute;left:30px;top:80px;width:1000px;display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div class="dev" data-in="4+0.2"><div class="dn"><i data-ic="smartphone"></i>AP-0137 · 李明<span class="st">在线</span></div><div class="dd"><span>位置 <b>杭州 · 西湖区</b></span><span>电量 <b>76%</b></span><span>工作应用 <b>6/6 正常</b></span><span>系统 <b>合规</b></span></div></div>
+            <div class="dev" data-in="4+0.3"><div class="dn"><i data-ic="smartphone"></i>AP-0142 · 孙婷<span class="st">在线</span></div><div class="dd"><span>位置 <b>杭州 · 滨江区</b></span><span>电量 <b>58%</b></span><span>工作应用 <b>6/6 正常</b></span><span>系统 <b>合规</b></span></div></div>
+            <div class="dev" data-in="4+0.4"><div class="dn"><i data-ic="smartphone"></i>AP-0155 · 周立<span class="st">在线</span></div><div class="dd"><span>位置 <b>宁波 · 鄞州区</b></span><span>电量 <b>91%</b></span><span>工作应用 <b>6/6 正常</b></span><span>系统 <b>合规</b></span></div></div>
+            <div class="dev" data-in="4+0.5" id="dev-lost" style="border:2px solid #fca5a5"><div class="dn"><i data-ic="smartphone"></i>AP-0161 · 吴昊<span class="st" id="dev-st" style="color:#d97706">报失</span></div><div class="dd"><span>最后位置 <b>上海 · 静安区</b></span><span>电量 <b>23%</b></span><span>工作应用 <b>6/6</b></span><span>状态 <b id="dev-state">待处理</b></span></div></div>
+            <div class="dev" data-in="4+0.6"><div class="dn"><i data-ic="smartphone"></i>AP-0168 · 陈思<span class="st">在线</span></div><div class="dd"><span>位置 <b>杭州 · 上城区</b></span><span>电量 <b>64%</b></span><span>工作应用 <b>6/6 正常</b></span><span>系统 <b>合规</b></span></div></div>
+            <div class="dev" data-in="4+0.7"><div class="dn"><i data-ic="smartphone"></i>AP-0170 · 刘洋<span class="st">在线</span></div><div class="dd"><span>位置 <b>杭州 · 西湖区</b></span><span>电量 <b>82%</b></span><span>工作应用 <b>6/6 正常</b></span><span>系统 <b>合规</b></span></div></div>
+          </div>
+          <div class="panel" data-in="4+1.0" style="left:30px;top:470px;width:1000px;height:310px">
+            <div class="pt">设备事件 · 本周</div>
+            <table class="t">
+              <tr><th>时间</th><th>设备</th><th>事件</th><th>处置</th></tr>
+              <tr><td>12/08 14:20</td><td>AP-0161 · 吴昊</td><td>员工报失</td><td style="color:#dc2626">远程锁定中</td></tr>
+              <tr><td>12/07 18:02</td><td>AP-0149 · 陈思</td><td>尝试安装未授权应用</td><td style="color:#16a34a">已拦截</td></tr>
+              <tr><td>12/06 09:15</td><td>AP-0133 · 孙婷</td><td>设备恢复出厂设置</td><td style="color:#16a34a">自动重新纳管 · 工作应用已恢复</td></tr>
+              <tr><td>12/05 20:40</td><td>AP-0120 · 周立</td><td>非工作时段外呼</td><td style="color:#d97706">已提醒</td></tr>
+            </table>
+          </div>
+          <div class="panel" data-in="4+0.9" data-a="right" style="left:1060px;top:80px;width:428px;height:700px">
+            <div class="pt"><i data-ic="lock" style="color:#3366ff"></i>AP-0161 · 远程管控</div>
+            <div style="display:flex;flex-direction:column;gap:12px;margin-top:18px">
+              <div class="abtn" id="dev-lock" style="justify-content:flex-start;font-size:17px;padding:14px 16px"><i data-ic="lock"></i>远程锁定</div>
+              <div class="abtn" style="justify-content:flex-start;font-size:17px;padding:14px 16px;background:#fff1f1;color:#b91c1c"><i data-ic="trash"></i>擦除工作数据</div>
+              <div class="abtn" style="justify-content:flex-start;font-size:17px;padding:14px 16px"><i data-ic="mappin"></i>定位设备</div>
+            </div>
+            <div style="font-size:16px;font-weight:700;margin-top:26px">应用白名单</div>
+            <div style="font-size:15px;line-height:2.1;margin-top:6px;color:var(--p-ink2)">
+              <div style="display:flex;justify-content:space-between">工作电话 / 工作消息 / 短信<span style="color:#16a34a">系统级 · 不可卸载</span></div>
+              <div style="display:flex;justify-content:space-between">eKYC / 文档 / AI 助理<span style="color:#16a34a">系统级 · 不可卸载</span></div>
+              <div style="display:flex;justify-content:space-between">企业审批 / 邮箱<span style="color:#3366ff">已允许</span></div>
+              <div style="display:flex;justify-content:space-between">其他应用<span style="color:#dc2626">禁止安装</span></div>
+            </div>
+            <div data-in="4+2.6" data-a="pop" data-sfx="ding" style="margin-top:22px;padding:14px 16px;border-radius:12px;background:#e7f8ee;color:#15803d;font-size:16px;font-weight:700;display:flex;gap:8px;align-items:center"><i data-ic="checkcircle"></i>AP-0161 已远程锁定，工作数据已加密保护</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 合规与隐私 ================= -->
+  <section class="scene" id="s-trust">
+    <div class="ttl" style="top:110px">
+      <div data-in="0+0" class="kicker">安全与合规</div>
+      <div data-in="0+0.2" class="h2" style="margin-top:18px">管得住，也守得住边界</div>
+    </div>
+    <div class="tile" data-in="1+0" style="left:140px;top:300px;width:520px;height:250px"><div class="ti b"><i data-ic="mic"></i></div><h4>录音提前告知</h4><p>通话接通即播报录音提示，留存告知记录</p></div>
+    <div class="tile" data-in="1+1.0" style="left:700px;top:300px;width:520px;height:250px"><div class="ti c"><i data-ic="lock"></i></div><h4>加密存储</h4><p>传输与存储全程加密，密钥由企业掌握</p></div>
+    <div class="tile" data-in="1+2.2" style="left:1260px;top:300px;width:520px;height:250px"><div class="ti v"><i data-ic="users"></i></div><h4>权限分级</h4><p>按角色最小授权，敏感字段默认脱敏</p></div>
+    <div class="tile" data-in="1+3.2" style="left:140px;top:590px;width:520px;height:250px"><div class="ti a"><i data-ic="doc"></i></div><h4>操作留痕</h4><p>每一次查看、导出、下载都有审计日志</p></div>
+    <div class="tile" data-in="1+4.4" style="left:700px;top:590px;width:520px;height:250px"><div class="ti g"><i data-ic="server"></i></div><h4>私有化部署</h4><p>支持本地机房 / 私有云，满足数据驻留要求</p></div>
+    <div class="tile" data-in="2+0" style="left:1260px;top:590px;width:520px;height:250px;border-color:rgba(43,212,197,.45)"><div class="ti c"><i data-ic="layers"></i></div><h4>工作与个人空间隔离</h4><p>只管理工作数据，员工个人空间不采集</p></div>
+  </section>
+
+  <!-- ================= 价值 ================= -->
+  <section class="scene" id="s-value">
+    <div class="ttl" style="top:110px">
+      <div data-in="0+0" class="kicker">价值</div>
+      <div data-in="0+0.2" class="h2" style="margin-top:18px">降本 · 增效 · 控风险</div>
+    </div>
+    <div class="tile" data-in="0+0.6" style="left:140px;top:290px;width:520px;height:330px"><div class="ti c"><i data-ic="wallet"></i></div><h4>降成本</h4><p>一部手机替代座机 + 电脑坐席<br>外勤即工位，开箱即用</p></div>
+    <div class="tile" data-in="0+2.4" style="left:700px;top:290px;width:520px;height:330px"><div class="ti v"><i data-ic="sparkles"></i></div><h4>提效率</h4><p>AI 承担重复沟通与文书<br>员工专注高价值客户</p></div>
+    <div class="tile" data-in="1+0" style="left:1260px;top:290px;width:520px;height:330px"><div class="ti r"><i data-ic="shieldck"></i></div><h4>控风险</h4><p>全程留痕 + 实时预警<br>客户资产留在企业</p></div>
+    <div style="position:absolute;left:140px;right:140px;top:690px">
+      <div data-in="2+0" style="font-size:22px;color:var(--muted);text-align:center">适用场景</div>
+      <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:20px">
+        <span class="chip b" data-in="2+0.2" data-a="pop" style="font-size:24px;padding:10px 24px">银行信贷</span>
+        <span class="chip b" data-in="2+0.5" data-a="pop" style="font-size:24px;padding:10px 24px">消费金融</span>
+        <span class="chip b" data-in="2+0.8" data-a="pop" style="font-size:24px;padding:10px 24px">保险</span>
+        <span class="chip b" data-in="2+1.1" data-a="pop" style="font-size:24px;padding:10px 24px">贷后服务</span>
+        <span class="chip v" data-in="2+1.6" data-a="pop" style="font-size:24px;padding:10px 24px">地产汽车</span>
+        <span class="chip v" data-in="2+2.0" data-a="pop" style="font-size:24px;padding:10px 24px">教育招生</span>
+        <span class="chip g" data-in="2+3.0" data-a="pop" style="font-size:24px;padding:10px 24px">外勤服务</span>
+        <span class="chip g" data-in="2+3.5" data-a="pop" style="font-size:24px;padding:10px 24px">出海团队</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 结尾 ================= -->
+  <section class="scene" id="s-outro">
+    <div class="ttl" style="top:250px">
+      <div data-in="0+0" data-a="pop" class="logo" style="width:120px;height:120px;font-size:64px;margin:0 auto"><i data-ic="phonespark"></i></div>
+      <div data-in="0+0.2" style="font-size:120px;font-weight:700;margin-top:36px;letter-spacing:1px;line-height:1"><span class="grad">Agent</span>Phone</div>
+      <div data-in="0+0.6" style="font-size:50px;font-weight:700;margin-top:24px;letter-spacing:4px">AI 工作手机</div>
+      <div data-in="1+0" style="font-size:34px;color:#b9c6ea;margin-top:40px">让每一位员工，都带着一支 AI 团队去工作</div>
+      <div data-in="1+2.2" data-a="fade" style="font-size:20px;color:var(--dim);margin-top:60px">产品原型研发中 · 画面为概念演示，数据均为模拟 · 产品名为暂定名</div>
+    </div>
+  </section>
+
+  <div id="brand-mark"><b>AgentPhone</b>· 概念原型演示</div>
+  <div id="sub"><span></span></div>
+  <div id="black" style="position:absolute;inset:0;background:#000;opacity:0;pointer-events:none"></div>
+</div>
+<script src="timeline.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
